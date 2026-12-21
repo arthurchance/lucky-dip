@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="96" viewBox="0 0 460 96" role="img" aria-label="TRY IT LIVE">
+  <title>TRY IT LIVE</title>
+  <rect x="5" y="6" width="454" height="89" rx="18" fill="#283de9"/>
+  <rect x="2" y="2" width="452" height="87" rx="16" fill="#ffde34" stroke="#283de9" stroke-width="4"/>
+  <g fill="#1e32d4">
+    <circle cx="49" cy="45.5" r="27"/>
+    <path d="M42 32L63 45.5 42 59Z" fill="#ffde34"/>
+    <text x="225" y="59" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="38" font-weight="900" letter-spacing="1">TRY IT LIVE</text>
+    <path d="M390 61L420 31M393 31H420V58" fill="none" stroke="#1e32d4" stroke-width="7"/>
+  </g>
+</svg>
