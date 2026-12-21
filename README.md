@@ -1,5 +1,9 @@
 # ✳ Lucky Dip
 
+<a href="https://arthurchance.github.io/lucky-dip/"><img src="./gallery/try-it-live.svg" alt="TRY IT LIVE" width="460"></a>
+
+[Open Lucky Dip in your browser](https://arthurchance.github.io/lucky-dip/) · No download or sign-in required.
+
 **A video toy by BRAINCLUB 5000** · 16 effects · Runs offline
 
 Drop in a clip. Pick a name that makes you laugh. See what happens to the picture.
@@ -14,7 +18,7 @@ Drop in a clip. Pick a name that makes you laugh. See what happens to the pictur
 
 ## Start here
 
-Download **Lucky-Dip.html** and double-click it to open it in a desktop browser. If you downloaded the ZIP, unzip it and open **index.html** with the other files beside it. Your footage stays on your computer.
+For offline use, download **Lucky-Dip.html** and double-click it to open it in a desktop browser. If you downloaded the ZIP, unzip it and open **index.html** with the other files beside it. Your footage stays on your computer.
 
 Choose **Load video** or try the demo. **Surprise me** picks a different effect. **Remix** changes the settings of the one you’re using. Tap **Original** to compare.
 
